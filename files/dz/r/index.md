@@ -8,7 +8,7 @@
 
 5. $\dfrac{\sqrt{3}}{\cos^2 x} - 4\mathrm{tg}\, x = 0$
 
-6. $\mathrm{ctg}^2 x + (\sqrt{3} - 1)\mathrm{ctg}\, x - \sqrt{3} = 0$
+6. $\mathrm{ctg}^2 x + (\sqrt{3} - 1)\mathrm{ctg}\ x - \sqrt{3} = 0$
 
 7. $\cos 2x - \sqrt{2}\sin\left(\dfrac{\pi}{2} + x\right) + 1 = 0$
 
