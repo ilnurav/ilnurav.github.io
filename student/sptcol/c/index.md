@@ -40,3 +40,4 @@
 - 📝 **[Работа №6](https://docs.google.com/document/d/15k6B8tsk18SkRvyjbkDNUuQ-b3Z0LnyoDafkbaJdUU0/edit?usp=sharing)** *(от 11.11.26)*
 - 📝 **[Работа №7](https://docs.google.com/document/d/1YWfnAYUra5Y2eH20PGrDeFv42sgxLUu7syixGRoXulw/edit?usp=sharing)** *(от 18.11.26)*
 - 📝 **[Работа №8](https://docs.google.com/document/d/1_sQBi0URSlTzFRkQBKY48tyv3bGlmednls6A-hhQpHc/edit?usp=sharing)** *(от 25.11.26)*
+- 📝 **[Работа №9](http://ilnurav.github.io/student/sptcol/c/9)** *(от 02.12.26)*
