@@ -31,3 +31,4 @@
 | **Работа №2** | 📄 [Документ с заданием](https://docs.google.com/document/d/1-eknVrYFxacEWCRyVXvA5xRcb5KdrnpEOlUGpewhiYA/edit?usp=sharing) |
 | **Работа №3** | 📄 [Документ с заданием](https://docs.google.com/document/d/121SIXHvT9PXWwV9i-9kRYvt0hV2WpcAVGFWYAmcGEFM/edit?usp=sharing) |
 | **Работа №4** | 📄 [Документ с заданием](https://docs.google.com/document/d/1IXc2JuuDoxaYexkBfOaKMfKkolDP1pLkEUO8FrN3K6I/edit?usp=sharing) |
+| **Работа №5** | 📄 [Документ с заданием](https://docs.google.com/document/d/1xoeNEU2upkBJIf9nb2f25LA3JBaFDDQ5KqIp2R576Pw/edit?usp=sharing) |
