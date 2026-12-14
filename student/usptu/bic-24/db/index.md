@@ -20,6 +20,7 @@
 - ▶️ **[Ссылка на записи лекций](https://cloud.mail.ru/public/f4YV/jiHcVkaGW)**
 - 📑 **[Требования к оформлению и темы курсовых работ](https://docs.google.com/document/d/1z_672vt0OYYiDsD5nGq0ANDCemrUbItu/edit?usp=sharing&ouid=109965344791159460638&rtpof=true&sd=true)**
 - 📖 **[Пример оформленной курсовой работы](https://docs.google.com/document/d/1GUxev2PfVmTxAd2NBrAyApqO4yGJoH_t/edit?usp=sharing&ouid=109965344791159460638&rtpof=true&sd=true)**
+- 📖 **[Требования к оформлению презентации на защиту курсовой работы](https://ilnurav.github.io/student/usptu/bic-24/db/preza/)**
 
 ---
 
