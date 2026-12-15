@@ -19,6 +19,7 @@
 | **07** | Лабораторная работа №7 | [📄 Открыть PDF](../labs/lab_7.pdf) |
 | **08** | Лабораторная работа №8 | [📄 Открыть PDF](../labs/lab_8.pdf) |
 | **09** | Лабораторная работа №9 | [📄 Открыть PDF](../labs/lab_9.pdf) |
+| **10** | Лабораторная работа №10 | [📄 Открыть PDF](../labs/lab_10.pdf) |
 
 ---
 
@@ -29,9 +30,12 @@
 | **01** | Практическая работа №1 | [📄 Открыть PDF](../labs/pract_1.pdf) |
 | **02** | Практическая работа №2 | [📄 Открыть PDF](../labs/pract_2.pdf) |
 | **03** | Практическая работа №3 | [📄 Открыть PDF](../labs/pract_3.pdf) |
+| **04** | Практическая работа №4 | [📄 Открыть PDF](../labs/pract_4.pdf) |
 
 ---
 
 ## 📚 Вопросы по Python
+
+[Вопросы по Python](https://ilnurav.github.io/student/usptu/bsa/python/)
 
 [Вопросы по Python](https://ilnurav.github.io/student/usptu/bsa/python/)
