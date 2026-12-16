@@ -6,6 +6,11 @@
 
 ---
 
+## 🧪 Ведомость сдачи работ
+[📄 Открыть ведомость](https://docs.google.com/spreadsheets/d/13vbkwppbegr_9ZueZA3Q9B8K-wnVzIRDrYhcaXYVpZo/edit?usp=sharing) |
+
+---
+
 ## 🧪 Лабораторные работы
 
 | № | Задание | Материалы |
