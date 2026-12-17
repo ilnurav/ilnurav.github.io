@@ -16,7 +16,7 @@
 
 ## 🔗 Основные ссылки
 * 📤 **[Форма для сдачи работ](https://forms.gle/9ZaC1atsCEL7LWVu5)**
-* 📊 Учет сданных работ будет позже
+* 📊 **[Учет сданных работ](https://docs.google.com/spreadsheets/d/17w86C13YLT_nW1pOSkKsGnZ-DIL6-URyoDv7ys3gye4/edit?usp=sharing)**
 
 ---
 
