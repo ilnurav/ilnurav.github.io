@@ -16,7 +16,7 @@
 
 ## 🔗 Основные ссылки
 * 📤 [Форма для сдачи работ БПИз-22](https://forms.gle/VDTQFB5TCnmA5xJy9) 
-* 📊 Учет сданных работ будет на самой сессии после сдачи всех работ
+* 📊 [Учет сданных работ](https://docs.google.com/spreadsheets/d/1fHrQqhRTpC5x1Uasmqgk7cUtQyzrfrJ3zNPAGEnzs-0/edit?usp=sharing)
 
 ---
 
