@@ -43,3 +43,4 @@
 - 📝 **[Работа №9](http://ilnurav.github.io/student/sptcol/c/9)** *(от 02.12.26)*
 - 📝 **[Работа №10](http://ilnurav.github.io/student/sptcol/c/10)** *(от 09.12.26)*
 - 📝 **[Работа №11](http://ilnurav.github.io/student/sptcol/c/11)** *(от 16.12.26)*
+- 📝 **[Итоговая работа](http://ilnurav.github.io/student/sptcol/c/12)** *(от 23.12.26)*
